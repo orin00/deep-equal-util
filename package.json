@@ -1,5 +1,5 @@
 {
-  "name": "deep-equal-util",
+  "name": "@orin00/deep-equal-util",
   "version": "1.0.0",
   "description": "A recursive deep equality comparison utility for Node.js and Browser environments.",
   "main": "index.js",
