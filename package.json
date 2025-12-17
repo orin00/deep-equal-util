@@ -1,0 +1,25 @@
+{
+  "name": "deep-equal-util",
+  "version": "1.0.0",
+  "description": "A recursive deep equality comparison utility for Node.js and Browser environments.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "deep-equal",
+    "equality",
+    "comparison",
+    "recursive",
+    "util"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/orin00/deep-equal-util.git"
+  },
+  "engines": {
+    "node": ">=10.0.0"
+  },
+  "author": "orin00",
+  "license": "MIT"
+}
